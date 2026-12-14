@@ -20,6 +20,11 @@ WHERE date >= DATE '2026-01-01' GROUP BY ALL ORDER BY 1, 3 DESC;
 **Use with Claude Code or any MCP client:** after a build, add a DuckDB MCP server:
 `claude mcp add parlement -- uvx mcp-server-motherduck --db-path :memory: --read-write --init-sql "$PWD/out/load.sql"`
 
+## Research
+
+[`research/`](research/README.md): two desk-research reports on the levers that move five
+French national objectives, with their notes and an index of every source cited.
+
 ## Sources and licence
 
 Data: © Assemblée nationale (data.assemblee-nationale.fr) and Sénat (data.senat.fr), under

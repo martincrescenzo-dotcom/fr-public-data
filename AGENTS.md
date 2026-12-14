@@ -90,6 +90,13 @@ WHERE scrutin_id IN (SELECT scrutin_id FROM an_scrutins ORDER BY date DESC, nume
 GROUP BY ALL ORDER BY date DESC, numero DESC, groupe, n DESC;
 ```
 
+## Research on levers for national objectives
+
+`research/` holds desk research on what moves five French objectives (healthy life
+expectancy, poverty, purchasing power, green space proximity, fulfilment at work): two
+reports, their notes, and `sources.jsonl` (every citation with its reading status and
+evidence level). Read `research/README.md` first; respect its reading-status rules.
+
 ## Other official sources (not loaded here)
 
 - HATVP (hatvp.fr/open-data): declarations of interests of MPs, register of lobbyists.

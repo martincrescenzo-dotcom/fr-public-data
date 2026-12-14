@@ -1,0 +1,87 @@
+# Research: levers for five French national objectives
+
+Desk research (December 2026) on what moves five objectives, stated by the author in
+French and kept verbatim:
+
+1. la progression de l'espérance de vie en bonne santé
+2. la reduction du taux de la population en dessous du seuil de pauvreté
+3. la progression du pouvoir d'achat local et en relativité internationale
+4. la progression de la proximité des citoyens à des espaces verts
+5. bonheurs des gents par la realisation personnelle / vocation (pas forcement manuelle)
+
+Framework: OGSM (Objectives, Goals, Strategies, Measures), classic definition. Goals are
+the observable results that show an objective advancing, stated without target values.
+Study 2 adds two levels below each Goal: *moteurs* (intermediate outcomes, not
+actionable, e.g. employment of 55–64-year-olds) and *leviers actionnables* (instruments a
+public actor sets directly, e.g. the minimum legal retirement age), kept only with causal
+evidence or listed apart as unproven. Strategies are the author's to write; none are
+drafted here.
+
+## Start here (agents)
+
+1. `data/goals.jsonl` and `data/leviers.jsonl`: the Goals and the levers, structured.
+2. `data/indicateurs.jsonl`: every indicator value used, with year, producer, source.
+3. `02-leviers-causaux/report.md`: the reasoning, in French. Study 2 supersedes study 1.
+4. `flags.jsonl` before quoting anything: weak, borderline, corrected or conflicting sources.
+
+## Layout
+
+| Path | Content |
+|---|---|
+| `data/goals.jsonl` | One Goal per line: objective, direction, official indicator, producer, frequency, role (principal or guard-rail), limits |
+| `data/leviers.jsonl` | One lever–study pair per line: moteur, instrument, actor, study, design, evidence level, effect, conditions, who disputes it, effects on other objectives, evaluation status, sources |
+| `data/indicateurs.jsonl` | Indicator values: objective, indicator, producer, area, population, value, unit, year, source, remark |
+| `01-leviers-et-goals/` | Study 1: report, notes, verification logs |
+| `02-leviers-causaux/` | Study 2: report, notes, verification logs |
+| `*/verification/*.jsonl` | One line per source checked: URL, version actually read, publisher, blue chip or not, access, action (confirmed, corrected, replaced, deleted, restored) |
+| `flags.jsonl` | Every source an agent should treat with care, with the reason |
+| `flags_manual.jsonl` | The judgment calls behind part of `flags.jsonl` |
+| `sources.jsonl` | Every citation in the notes and reports, one per line, with its context; `status` is `read`, `read_other_version` or `read_abstract_only` (inferred from the line: the verification logs are authoritative) |
+| `sync.py` | Rebuilds this folder from the working copies |
+
+## How the sources were checked
+
+Every link in every note was opened and the supporting passage read (802 source checks,
+December 2026). Claims were confirmed, corrected to match the source, re-sourced to a
+blue-chip source, or deleted. Sources blocked to automated readers were then read in an
+ordinary browser where the site served them without any challenge; sites showing a
+CAPTCHA or bot check were left unread and their claims deleted. No block was bypassed.
+
+**Blue chip** = official statistics and public institutions (INSEE, DREES, DARES, Eurostat,
+OECD, WHO, IMF, EU institutions, Cour des comptes, France Stratégie, CAE, parliaments…),
+peer-reviewed journals, working-paper series of recognised research institutions (NBER,
+IZA, CEPR, IPP, OFCE, CREST…), and established non-partisan research bodies. Not blue chip,
+removed: press, blogs, lobbies and industry, advocacy groups and partisan think tanks,
+unions, consultancies, student theses, unpublished preprints.
+
+**Reading status** in the notes: `lu` = the passage was read in the cited document;
+`lu (version …)` = read in another version of the same work (working paper, author copy,
+abstract only, browser): check `flags.jsonl` before relying on the exact figure.
+
+**Evidence level** (study 2): 1 meta-analysis or systematic review, 2 randomised trial,
+3 quasi-experiment, 4 simulation or model, 5 observational association.
+
+## Flag types in flags.jsonl
+
+| flag | meaning |
+|---|---|
+| `not_blue_chip_removed` | A non-blue-chip source was replaced or its claim deleted |
+| `unreadable_claim_deleted` | A blue-chip source could not be read; its claim was deleted |
+| `read_other_version` | Read in another version than the one first cited |
+| `note_error_corrected` | The research note misstated the source; corrected |
+| `restored_after_browser_read` | Deleted, then restored after reading it in a browser |
+| `borderline_blue_chip`, `borderline_host` | Judgment call on the source or where it is hosted |
+| `abstract_only`, `working_paper_only` | Full or published text not read |
+| `source_internal_error` | The official source contradicts itself |
+| `sources_disagree` | Two blue-chip sources give different values |
+| `conflict_of_interest` | Authors linked to what they evaluate |
+
+## Querying
+
+```sh
+jq -c 'select(.niveau_preuve != null and .niveau_preuve <= 2)' research/data/leviers.jsonl
+jq -c 'select(.objectif == 2)' research/data/goals.jsonl
+jq -r '.flag' research/flags.jsonl | sort | uniq -c
+```
+
+Third-party documents are cited by URL, not copied: most are under copyright.
