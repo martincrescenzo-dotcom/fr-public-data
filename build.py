@@ -19,6 +19,7 @@ import time
 import urllib.request
 import zipfile
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import pyarrow as pa
@@ -35,19 +36,29 @@ SENAT_GROUPES = "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv"
 manifest = {"tables": {}, "sources": {}}  # no build time: the file changes only when the data does
 
 
-def fetch(url: str) -> bytes:
+def get(url: str) -> tuple[bytes, str]:
     for attempt in range(4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "fr-public-data-build"})
             with urllib.request.urlopen(req, timeout=300) as r:
-                data = r.read()
-                manifest["sources"][url] = r.headers.get("Last-Modified")
-                return data
+                return r.read(), r.headers.get("Last-Modified")
         except Exception as e:  # network hiccups on government servers are common
             if attempt == 3:
                 raise
             print(f"retry {url}: {e}", file=sys.stderr)
             time.sleep(10 * (attempt + 1))
+
+
+def fetch(url: str, tries: int = 1) -> bytes:
+    """tries > 1: the Assemblée's cache sometimes serves the previous day's file; keep the newest."""
+    best = None
+    for _ in range(tries):
+        data, modified = get(url)
+        stamp = parsedate_to_datetime(modified) if modified else datetime.min.replace(tzinfo=timezone.utc)
+        if best is None or stamp > best[0]:
+            best = (stamp, data, modified)
+    manifest["sources"][url] = best[2]
+    return best[1]
 
 
 def as_list(x):
@@ -83,7 +94,7 @@ POSITIONS = {"pours": "pour", "contres": "contre", "abstentions": "abstention",
              "nonVotants": "non_votant", "nonVotantsVolontaires": "non_votant_volontaire"}
 an_scrutins, an_votes, an_corrections = [], [], []
 for leg in AN_LEGISLATURES:
-    z = zipfile.ZipFile(io.BytesIO(fetch(f"{AN}/{leg}/loi/scrutins/Scrutins.json.zip")))
+    z = zipfile.ZipFile(io.BytesIO(fetch(f"{AN}/{leg}/loi/scrutins/Scrutins.json.zip", tries=3)))
     for n in z.namelist():
         if not n.endswith(".json"):
             continue
@@ -128,7 +139,7 @@ write("an_mises_au_point", an_corrections, pa.schema([
 del an_votes
 
 # --- Assemblée nationale: people, mandates, organs ------------------------------
-z = zipfile.ZipFile(io.BytesIO(fetch(AN_AMO)))
+z = zipfile.ZipFile(io.BytesIO(fetch(AN_AMO, tries=3)))
 acteurs, mandats, organes = [], [], []
 for n in z.namelist():
     if "/acteur/" in n:
@@ -245,4 +256,6 @@ write("senat_groupes", [{
     ("senateur_id", S), ("groupe_code", S), ("groupe", S), ("fonction", S), ("date_debut", D), ("date_fin", D)]))
 
 (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False))
+views = (Path(__file__).parent / "views.sql").read_text()
+(OUT / "load.sql").write_text(views.replace("SET VARIABLE base = 'out/';", f"SET VARIABLE base = '{OUT.resolve()}/';"))
 print("done")

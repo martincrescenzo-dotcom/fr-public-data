@@ -1,19 +1,18 @@
--- Loads the latest release into an in-memory DuckDB (about 10 MB, a few seconds).
--- Used by the MCP server (.mcp.json) and by: duckdb -init views.sql
--- Local build instead: replace the base URL with 'out/'.
-INSTALL httpfs; LOAD httpfs;
-SET VARIABLE base = 'https://github.com/OWNER/fr-public-data/releases/download/data/';
+-- Views over the Parquet files built by build.py: a rebuild is visible at the next query.
+-- build.py writes out/load.sql: this file with `base` set to the absolute path of out/.
+-- Use that one (MCP server, or: duckdb -init out/load.sql); this one works from the repo root.
+SET VARIABLE base = 'out/';
 
-CREATE TABLE an_scrutins       AS FROM read_parquet(getvariable('base') || 'an_scrutins.parquet');
-CREATE TABLE an_votes          AS FROM read_parquet(getvariable('base') || 'an_votes.parquet');
-CREATE TABLE an_mises_au_point AS FROM read_parquet(getvariable('base') || 'an_mises_au_point.parquet');
-CREATE TABLE an_acteurs        AS FROM read_parquet(getvariable('base') || 'an_acteurs.parquet');
-CREATE TABLE an_mandats        AS FROM read_parquet(getvariable('base') || 'an_mandats.parquet');
-CREATE TABLE an_organes        AS FROM read_parquet(getvariable('base') || 'an_organes.parquet');
-CREATE TABLE senat_scrutins    AS FROM read_parquet(getvariable('base') || 'senat_scrutins.parquet');
-CREATE TABLE senat_votes       AS FROM read_parquet(getvariable('base') || 'senat_votes.parquet');
-CREATE TABLE senat_senateurs   AS FROM read_parquet(getvariable('base') || 'senat_senateurs.parquet');
-CREATE TABLE senat_groupes     AS FROM read_parquet(getvariable('base') || 'senat_groupes.parquet');
+CREATE VIEW an_scrutins       AS FROM read_parquet(getvariable('base') || 'an_scrutins.parquet');
+CREATE VIEW an_votes          AS FROM read_parquet(getvariable('base') || 'an_votes.parquet');
+CREATE VIEW an_mises_au_point AS FROM read_parquet(getvariable('base') || 'an_mises_au_point.parquet');
+CREATE VIEW an_acteurs        AS FROM read_parquet(getvariable('base') || 'an_acteurs.parquet');
+CREATE VIEW an_mandats        AS FROM read_parquet(getvariable('base') || 'an_mandats.parquet');
+CREATE VIEW an_organes        AS FROM read_parquet(getvariable('base') || 'an_organes.parquet');
+CREATE VIEW senat_scrutins    AS FROM read_parquet(getvariable('base') || 'senat_scrutins.parquet');
+CREATE VIEW senat_votes       AS FROM read_parquet(getvariable('base') || 'senat_votes.parquet');
+CREATE VIEW senat_senateurs   AS FROM read_parquet(getvariable('base') || 'senat_senateurs.parquet');
+CREATE VIEW senat_groupes     AS FROM read_parquet(getvariable('base') || 'senat_groupes.parquet');
 
 -- One row per deputy per vote, with names, group at the time of the vote and the vote's subject.
 CREATE VIEW an_votes_detail AS

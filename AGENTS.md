@@ -1,18 +1,23 @@
 # fr-public-data: guide for agents
 
-Votes of the French Parliament, rebuilt every day from the official open data of the
+Votes of the French Parliament, built from the official open data of the
 Assemblée nationale and the Sénat, as Parquet tables you can query with SQL.
 
 ## How to query
 
-- **MCP (this repo):** the `parlement` server in `.mcp.json` loads every table below into
-  DuckDB and runs your SQL. It returns at most 500 rows: aggregate in SQL, don't page.
-- **Any DuckDB:** `duckdb -init views.sql`, or read one file directly:
-  `SELECT * FROM 'https://github.com/OWNER/fr-public-data/releases/download/data/an_votes.parquet'`.
-- **Everything else public in France:** the `datagouv` server (data.gouv.fr: search
+- **MCP:** the `parlement` server (DuckDB over the local Parquet files) runs your SQL.
+  It returns at most 500 rows: aggregate in SQL, don't page.
+- **Shell:** `duckdb -init out/load.sql`, or Python `duckdb.connect().execute(open('out/load.sql').read())`.
+- **Everything else public in France:** the `datagouv` MCP server (data.gouv.fr: search
   datasets, read CSV rows). Use it for any subject these tables don't cover.
-- **Freshness:** `manifest.json` gives row counts and the source files' Last-Modified dates.
-  Cite the source and that date when you report figures (Licence Ouverte requires it).
+
+## Freshness: check before answering about recent votes
+
+The data is a snapshot, refreshed only on demand (no scheduled job, by choice).
+`out/manifest.json` gives the source files' Last-Modified dates. If the question concerns
+votes after that date, rebuild first: `uv run build.py out` (about 20 s); the views read
+the new files at the next query. Cite the source and its date in answers (Licence Ouverte
+requires it).
 
 Start with the two views; drop to the tables only when you need a column they lack.
 
@@ -94,7 +99,6 @@ GROUP BY ALL ORDER BY date DESC, numero DESC, groupe, n DESC;
 
 ## Maintaining this repo
 
-`build.py` is the whole pipeline (stdlib + pyarrow). The `build` workflow runs it daily at
-11:30 UTC, uploads the tables to the `data` release and commits `manifest.json` when the
-data changed. A table with 0 rows fails the run and keeps yesterday's release.
-Run locally: `uv run build.py out`, then `duckdb` with `views.sql` pointing at `out/`.
+`build.py` is the whole pipeline (stdlib + pyarrow): it downloads the official files,
+writes the tables to `out/`, then `out/manifest.json` and `out/load.sql` (`views.sql` with
+the absolute path of `out/`). A table with 0 rows stops the build. `out/` is not in git.
