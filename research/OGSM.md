@@ -6,13 +6,17 @@ Version du 23 décembre 2026. Un OGSM par objectif, à partir de [`GOALS.md`](GO
 |---|---|---|
 | **O** | Objective : ce qu'on veut | Les mots de l'auteur, inchangés |
 | **G** | Goals : le résultat visé | Top 5 % des pays quand une comparaison honnête existe |
-| **S** | Strategies : le chemin | Les leviers les mieux prouvés, dans l'ordre |
+| **Moteurs** | Le niveau entre le Goal et la Strategy | Ce qui fait bouger le Goal, mais qu'aucune loi ne règle directement : l'emploi, la santé mentale, les loyers |
+| **S** | Strategies : le chemin | Les leviers les mieux prouvés : ce qu'un décideur peut régler pour pousser un moteur |
 | **M** | Measures : comment on sait si ça marche | Un indicateur, son point de départ, sa fréquence |
 
-Trois choses valent pour les cinq :
+La chaîne se lit ainsi : la **stratégie** pousse un **moteur**, le moteur fait bouger le **Goal**. Exemple : on ne décrète pas « moins de tabagisme » (moteur), on fixe le prix du tabac (stratégie).
+
+Ce qui vaut pour les cinq :
 - **Aucune échéance n'est fixée.** Sans date, un Goal ne peut pas échouer : c'est à l'auteur de la mettre.
 - **Aucune stratégie n'est prouvée suffisante** pour atteindre un Goal.
 - **Comment les stratégies sont choisies :** un effet montré par une étude solide, dans le bon sens, non contredit par une étude aussi solide. Un modèle n'est accepté que si rien de mesuré ne touche le Goal, et c'est écrit. L'ordre pèse la preuve, la proximité au Goal et la taille de l'effet : c'est un jugement.
+- **Le lien entre moteur et Goal est souvent une association**, pas une cause prouvée. Sources : sections « Moteurs » du [rapport sur les leviers](02-leviers-causaux/report.md) et [premier rapport](01-leviers-et-goals/report.md).
 - « Qui décide » vient des études. L'État peut agir par une loi ou par un décret : ce point reste à vérifier levier par levier avant de chercher les votes.
 
 ## 1. Santé
@@ -27,14 +31,27 @@ Trois choses valent pour les cinq :
 | Garde-fou : réduire l'écart entre riches et pauvres | 13,0 ans d'espérance de vie chez les hommes, 8,7 chez les femmes (2020-2024) | Aucune ; ne pas l'aggraver |
 | Garde-fou : moins d'années avec une limitation forte | Point de départ non relevé | Aucune |
 
+**Moteurs**
+
+| Moteur | Son lien avec le Goal | Stratégie qui le pousse |
+|---|---|---|
+| Santé mentale | Avec le mal de dos et les troubles des articulations, première cause d'années vécues avec une incapacité en France | 1, 2 |
+| Mal de dos et articulations | Même rang | 5, preuve étrangère seulement |
+| Tabagisme | 14 % des décès (2019) | 3 |
+| Alcool | Seul moteur dont l'effet en années de bonne santé est modélisé pour la France | 4 |
+| Alimentation, activité physique, air, accès au médecin | Comptent, mais les leviers trouvés sont faibles, partagés ou jamais mesurés sur la santé | **Trou** |
+
+**À retenir :** le tabac et l'alcool font surtout mourir plus tôt ; la santé mentale et le dos font surtout vivre limité. Il faut agir sur les deux.
+
 **S : les leviers les mieux prouvés**
 
 | | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
 |---|---|---|---|---|---|
-| 1 | **Augmenter le prix du tabac** par la taxe | Prix +10 % : consommation −4 % | La plus solide : synthèse internationale du CIRC | Le gain en années de bonne santé n'est pas chiffré ; pèse plus sur les fumeurs modestes | État |
-| 2 | **Fixer un prix minimum de l'alcool** | Écosse : décès dus à l'alcool −13,4 %. Modèle pour la France : 29 600 années de vie en bonne santé par an | Mesure à l'étranger, confirmée par un modèle français de l'OCDE | Peu d'effet chez les personnes dépendantes | État |
-| 3 | **Rappeler chaque personne après une tentative de suicide**, partout (VigilanS) | Récidives −38 % à 12 mois ; 1 € investi en économise 2 | Deux mesures françaises | Concerne peu de personnes à l'échelle du pays | État |
-| 4 | **Donner accès à une psychothérapie structurée** | Dépression nettement réduite (0,47 à 0,79 écart-type) | La plus solide : 409 essais | Prouvé en essai, pas encore à l'échelle d'un pays | État, Assurance maladie |
+| 1 | **Donner accès à une psychothérapie structurée** | Dépression nettement réduite (0,47 à 0,79 écart-type) | La plus solide : 409 essais | Prouvé en essai, pas encore à l'échelle d'un pays | État, Assurance maladie |
+| 2 | **Rappeler chaque personne après une tentative de suicide**, partout (VigilanS) | Récidives −38 % à 12 mois ; 1 € investi en économise 2 | Deux mesures françaises | Concerne peu de personnes à l'échelle du pays | État |
+| 3 | **Augmenter le prix du tabac** par la taxe | Prix +10 % : consommation −4 % | La plus solide : synthèse internationale du CIRC | Le gain en années de bonne santé n'est pas chiffré ; pèse plus sur les fumeurs modestes | État |
+| 4 | **Fixer un prix minimum de l'alcool** | Écosse : décès dus à l'alcool −13,4 %. Modèle pour la France : 29 600 années de vie en bonne santé par an | Mesure à l'étranger, confirmée par un modèle français de l'OCDE | Peu d'effet chez les personnes dépendantes | État |
+| 5 | **Mener une campagne nationale sur le mal de dos**, avec évaluation : rester actif | Moins d'arrêts indemnisés et de frais médicaux | Mesure en Australie, avec un État voisin comme témoin | Aucune évaluation d'effet trouvée pour la campagne française de 2017 ; effet sur l'incapacité non mesuré | Assurance maladie |
 
 **Écartés :** contrôles routiers d'alcoolémie (le plus gros effet simulé, 44 300 années par an, mais aucune mesure réelle dans nos sources : premier candidat à ajouter) ; taxe sur les sodas de 2012 et sport à l'école (effet presque nul) ; zones à faibles émissions (résultats partagés).
 
@@ -59,6 +76,16 @@ Trois choses valent pour les cinq :
 | Garde-fou : moins d'enfants pauvres | 22,8 % (2025) | 10,9 % (Europe) |
 | Garde-fou : moins de privations graves | 7,0 % (2025) | 2,0 % (Europe) |
 | Garde-fou : moins de pauvreté ou d'exclusion sociale | 20,8 % (2025) | 15,0 % (Europe) |
+
+**Moteurs**
+
+| Moteur | Son lien avec le Goal | Stratégie qui le pousse |
+|---|---|---|
+| Niveau des aides par rapport au niveau de vie médian | Le plus direct : impôts et aides font passer le taux de 21,3 % à 14,4 % (2022, calcul de la DREES) | 1 |
+| Emploi des ménages pauvres | 36,1 % des chômeurs sont pauvres, contre 6,9 % des salariés ; mais la baisse du chômage de 2015 à 2022 n'a pas réduit la pauvreté d'autant | 2 |
+| Recours aux aides | Si tout le monde demandait le RSA et la prime d'activité : −0,7 point (simulé) | 3 |
+| Pensions alimentaires vraiment versées | Lien non chiffré dans nos sources | **Trou** : le versement automatique existe, son effet sur la pauvreté n'est pas évalué |
+| Niveau de vie médian | S'il monte, le seuil monte, et le taux relatif avec | Aucune : c'est un piège de mesure, pas une cible |
 
 **S : les leviers les mieux prouvés**
 
@@ -95,6 +122,18 @@ Trois choses valent pour les cinq :
 | Garde-fou : le ménage du milieu y gagne aussi | Point de départ non relevé | Aucune |
 | Garde-fou : ce qui reste après les dépenses contraintes | −1,1 % (2025, provisoire, ensemble des ménages) | Aucune |
 
+**Moteurs**
+
+| Moteur | Son lien avec le Goal | Stratégie qui le pousse |
+|---|---|---|
+| Salaires et partage des bénéfices | Entrent directement dans le revenu | 1 |
+| Coût du logement | Les locataires du privé y consacrent 25,4 % de leur revenu, contre 7,4 % pour les propriétaires sans emprunt | 2, 3 |
+| Emploi, surtout des seniors | Le plus gros moteur simulé par l'OCDE : 2,0 des 4,5 points de PIB gagnés en dix ans | **Trou** : reculer l'âge légal augmente l'emploi, mais aussi le chômage, l'invalidité et la maladie |
+| Productivité et compétences | Moteur de long terme ; 28 % des adultes lisent mal (2023), contre 22 % en 2012 | **Trou** : aucun levier mesuré en France |
+| Prix : concurrence, énergie | Agissent sur ce que le revenu permet d'acheter | **Trou** : effets temporaires, anciens ou petits |
+
+**À retenir :** les stratégies prouvées partagent mieux ou allègent les loyers. Aucune ne pousse les deux gros moteurs de long terme.
+
 **S : les leviers les mieux prouvés**
 
 | | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
@@ -128,6 +167,16 @@ Trois choses valent pour les cinq :
 
 **Attention :** la cible mondiale compte aussi les places publiques. On peut l'atteindre sans planter un arbre. La mesure INSEE ci-dessous est plus fidèle à l'objectif, mais n'existe pas dans les autres pays.
 
+**Moteurs**
+
+| Moteur | Son lien avec le Goal | Stratégie qui le pousse |
+|---|---|---|
+| Surface d'espaces verts ouverts près des logements | Agit par définition : un lieu ouvert plus près réduit la distance | 1, 2 |
+| Horaires d'ouverture des lieux existants | Même logique : un lieu fermé ne compte pas | 1 |
+| Entretien et sécurité | N'agit pas sur la distance, mais sur l'envie d'y aller | 2 |
+| Fréquentation | Dit si le lieu sert vraiment | 3 |
+| Arbres autour des logements | Goal garde-fou | **Trou** : aucune règle d'urbanisme évaluée |
+
 **S : les leviers les mieux prouvés**
 
 | | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
@@ -159,6 +208,16 @@ Trois choses valent pour les cinq :
 | Garde-fou : la note que chacun donne à sa vie | 6,6 sur 10 (2023-2025) | 7,2 (monde) |
 | Garde-fou : réduire l'écart entre modestes et aisés | 6,5 contre 7,9 sur 10 (2025) | Aucune |
 
+**Moteurs**
+
+| Moteur | Son lien avec le Goal | Stratégie qui le pousse |
+|---|---|---|
+| Santé mentale | Le facteur le plus lié à la satisfaction de vie au Royaume-Uni, devant le travail, la santé physique et le revenu (association) | 4 |
+| Autonomie et organisation du travail | Deuxième facteur (association) ; la participation protège le sens du travail | 1, 2 |
+| Compétences et projet de vie | Le plus proche du mot « vocation » ; lien avec le bonheur peu mesuré | 3 |
+| Emploi plutôt que chômage | Environ −0,7 point de satisfaction sur 10 au chômage (association, Grande-Bretagne) | Stratégie 2 de la pauvreté ; effet sur le bonheur non mesuré |
+| Lien social et bénévolat | Quand les associations de l'ex-Allemagne de l'Est ont disparu, le bien-être des bénévoles a nettement baissé | **Trou** : aucune politique d'ajout prouvée |
+
 **S : les leviers les mieux prouvés**
 
 | | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
@@ -166,8 +225,9 @@ Trois choses valent pour les cinq :
 | 1 | **Mieux organiser le travail** (charge, horaires, participation), plutôt que former les individus à résister | Moins d'épuisement : preuve forte ; bien-être : preuve modérée | La plus solide : synthèse de 52 revues | Taille de l'effet non chiffrée dans nos sources | Employeurs |
 | 2 | **Permettre deux jours de télétravail** quand le métier le permet | Satisfaction au travail 8,19 contre 7,84 sur 10 ; démissions −33 % | Essai sur 1 612 salariés | Une entreprise chinoise, dont un auteur est président ; exclut beaucoup de métiers | Employeurs |
 | 3 | **Financer des formations longues pour les adultes**, pas courtes | Jeunes et zones pauvres : une formation professionnelle longue augmente la satisfaction de vie, une courte la baisse. Chômeurs : +8 % avec une formation de loisir intensive, −4 % avec une formation courte | Suivi de 45 924 personnes, Royaume-Uni | Ne vaut que pour ces groupes | État, partenaires sociaux |
+| 4 | **Donner accès à une psychothérapie structurée** (même stratégie que pour la santé) | Dépression nettement réduite (0,47 à 0,79 écart-type) | La plus solide : 409 essais | Soigne la souffrance ; rien ne montre que cela donne une vocation | État, Assurance maladie |
 
-**Écartés :** pleine conscience à l'école et applications de bien-être au travail (aucun effet) ; 35 heures (études contradictoires) ; compte formation, bilan de compétences, apprentissage (jamais évalués sur le bien-être). La psychothérapie, retenue pour la santé, sert aussi cet objectif. **Rien n'est prouvé sur le sens de la vie.**
+**Écartés :** pleine conscience à l'école et applications de bien-être au travail (aucun effet) ; 35 heures (études contradictoires) ; compte formation, bilan de compétences, apprentissage (jamais évalués sur le bien-être). **Rien n'est prouvé sur le sens de la vie.**
 
 **M**
 
