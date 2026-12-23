@@ -40,6 +40,6 @@ Un essai aléatoire sur un programme de sens auprès de militaires ([Ríos et He
 
 ## Ce qui manque
 
-- Aucune preuve causale lue sur le sens de la vie dans la population générale.
+- Aucune preuve causale lue sur le sens de la vie dans la population générale. Chez des adultes atteints ou guéris d'un cancer, si : les programmes qui visent le sens l'augmentent de 0,42 écart-type ([Park et al. 2019, 29 essais](https://pmc.ncbi.nlm.nih.gov/articles/PMC6602826/)). Le sens peut donc bouger ; on ne sait pas si cela vaut pour tous.
 - Aucun chiffre mondial sur le sens de la vie. Le repère européen de 2013 (8,3 au Danemark et en Islande) ne permet pas de suivi annuel.
 - Il suffirait que l'INSEE repose la question de 2013 chaque année, avec une question par brique.

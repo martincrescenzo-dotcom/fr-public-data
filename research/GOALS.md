@@ -34,7 +34,7 @@ Ces cibles sont celles du deuxième meilleur pays. Ce ne sont pas des cibles mon
 - **Espaces verts :** arbres autour des logements ; qualité des espaces verts dans les quartiers modestes.
 - **Bonheur :** écart de satisfaction entre modestes et aisés.
 
-Pour savoir quels leviers font bouger ces Goals : [`CLASSEMENT.md`](CLASSEMENT.md). Pour la vue complète : [`OGSM.md`](OGSM.md).
+Pour la suite de la chaîne (moteurs, stratégies, mesures) : [`OGSM.md`](OGSM.md). Pour tous les leviers étudiés : [`CLASSEMENT.md`](CLASSEMENT.md).
 
 ## Trois réserves
 

@@ -15,15 +15,16 @@ level of the top 5% of countries, where a fair comparison exists (`GOALS.md`).
 Study 2 adds two levels below each Goal: *moteurs* (intermediate outcomes, not
 actionable, e.g. employment of 55–64-year-olds) and *leviers actionnables* (instruments a
 public actor sets directly, e.g. the minimum legal retirement age), kept only with causal
-evidence or listed apart as unproven. Strategies are the author's to write; none are
-drafted here.
+evidence or listed apart as unproven. The chain is Objective, Goals, moteurs, Strategies,
+Measures. Strategies are the best-proven levers, picked by a stated rule; the author keeps
+the dates, the order between objectives and a veto.
 
 ## Start here (agents)
 
 0. `GOALS.md`: one page, every Goal, its target or why it has none.
-   Then `CLASSEMENT.md`: every lever ranked by what it does to the Goal itself.
-   Then `OGSM.md`: the five OGSMs, as a chain Goal, moteur (driver), Strategy, Measure. Its Strategies are the best-proven levers per objective, picked by the rule stated on the page.
-1. `data/goals.jsonl` and `data/leviers.jsonl`: the Goals and the levers, structured.
+   Then `OGSM.md`: the five OGSMs. It holds the only ranking of drivers and Strategies.
+   Then `CLASSEMENT.md`: every lever studied, grouped by what it does to the Goal; no ranking.
+1. `data/goals.jsonl`, `data/moteurs.jsonl`, `data/strategies.jsonl` and `data/leviers.jsonl`: every level of the chain, structured.
 2. `data/indicateurs.jsonl`: every indicator value used, with year, producer, source.
 3. `03-pauvrete/report.md` for poverty: numbered Goals and the strictest sources. It
    supersedes studies 1 and 2 for objective 2.
@@ -36,13 +37,16 @@ drafted here.
 |---|---|
 | `data/goals.jsonl` | One Goal per line: objective, direction, official indicator, producer, frequency, role (principal or guard-rail), limits |
 | `data/leviers.jsonl` | One lever–study pair per line: moteur, instrument, actor, study, design, evidence level, effect, conditions, who disputes it, effects on other objectives, evaluation status, sources |
+| `data/moteurs.jsonl` | Drivers: rank, definition, weight or link to the Goal, nature of that link, sources, and the reason when no Strategy pushes it |
+| `data/strategies.jsonl` | Strategies: rank, drivers pushed, levers behind it, what is proven, strength, limit, who decides, measure and starting value |
 | `data/indicateurs.jsonl` | Indicator values: objective, indicator, producer, area, population, value, unit, year, source, remark |
 | `01-leviers-et-goals/` | Study 1: report, notes, verification logs |
 | `02-leviers-causaux/` | Study 2: report, notes, verification logs |
 | `GOALS.md` | All 19 Goals on one page; `top5_autres_objectifs.py` recomputes the non-poverty targets |
 | `03-pauvrete/` | Poverty: Goals set at the top 5% of countries, feasibility, what is known of the levers; `top5_monde.py` recomputes the world targets |
 | `04-sens-de-la-vie/` | Life meaning: proposed building blocks. An inference, labelled as such, not a finding |
-| `CLASSEMENT.md`, `classement.py` | Levers ranked per objective; the script checks that every lever in `leviers.jsonl` is covered, then writes the page from `data/classement.jsonl` |
+| `OGSM.md`, `ogsm.py` | The five OGSMs; the script refuses to write the page if a level is empty, a driver has neither a Strategy nor an explained hole, or a Strategy lacks a source or a measure |
+| `CLASSEMENT.md`, `classement.py` | All levers grouped by effect on the Goal; the script checks that every lever in `leviers.jsonl` is covered, then writes the page from `data/classement.jsonl` |
 | `data/retraits.jsonl` | Sources withdrawn on 23 December 2026, with the reason |
 | `*/verification/*.jsonl` | One line per source checked: URL, version actually read, publisher, blue chip or not, access, action (confirmed, corrected, replaced, deleted, restored) |
 | `flags.jsonl` | Every source an agent should treat with care, with the reason |
@@ -74,8 +78,10 @@ abstract only, browser): check `flags.jsonl` before relying on the exact figure.
 3 quasi-experiment, 4 simulation or model, 5 observational association.
 
 **Stricter rule since 23 December 2026, applied to all five objectives:** no study known
-only second-hand, and no second-tier journal read only as an abstract. Three abstracts from
-first-tier journals stay, labelled (Bloom 2013, Crépon 2013, Baker 2008). A second pass the
+only second-hand, and no second-tier journal read only as an abstract. Abstracts from
+first-tier journals stay, labelled (Bloom 2013, Crépon 2013, Baker 2008, Ettehad 2016,
+Nickow 2024, Fan 2025), as do three full Cochrane abstracts (falls, back pain, colorectal
+screening). A second pass the
 same day read the originals of studies cited through another document; four findings were
 corrected (see `flags.jsonl`). The critics named in `conteste_par` were not re-checked in
 that pass: some are reported by another source. Working notes and study 1 are kept as history, marked
@@ -90,6 +96,8 @@ that pass: some are reported by another source. Working notes and study 1 are ke
 | `read_other_version` | Read in another version than the one first cited |
 | `note_error_corrected` | The research note misstated the source; corrected |
 | `restored_after_browser_read` | Deleted, then restored after reading it in a browser |
+| `wrongly_withdrawn_restored` | Withdrawn by mistake, original then read, restored |
+| `not_reviewed_again` | Known limit of the last review |
 | `borderline_blue_chip`, `borderline_host` | Judgment call on the source or where it is hosted |
 | `abstract_only`, `working_paper_only` | Full or published text not read |
 | `source_internal_error` | The official source contradicts itself |
