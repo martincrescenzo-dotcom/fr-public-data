@@ -22,6 +22,7 @@ drafted here.
 
 0. `GOALS.md`: one page, every Goal, its target or why it has none.
    Then `CLASSEMENT.md`: every lever ranked by what it does to the Goal itself.
+   Then `OGSM.md`: the five OGSMs. Its Strategies are options; the owner has not chosen yet, so never present one as chosen.
 1. `data/goals.jsonl` and `data/leviers.jsonl`: the Goals and the levers, structured.
 2. `data/indicateurs.jsonl`: every indicator value used, with year, producer, source.
 3. `03-pauvrete/report.md` for poverty: numbered Goals and the strictest sources. It
