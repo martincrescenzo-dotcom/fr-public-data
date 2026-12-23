@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026 (non lues, ou revues de second rang lues en résumé). Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/03-pauvrete/` et `research/data/`.
+
 # Reducing the share of the French population below the poverty line ("réduction du taux de la population en dessous du seuil de pauvreté") — indicators, targets, levers, disagreements
 
 Research date: 14 Dec 2026. Eurostat values were pulled directly from the Eurostat dissemination API on that date (base URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}). EU-SILC "year N" in Eurostat tables uses income of year N-1: "the reference period of income refers to the calendar year before the year in which the survey took place" ([Eurostat, Information on data](https://ec.europa.eu/eurostat/web/income-and-living-conditions/information-data), lu). So **SILC 2025 ≈ income 2024 ≈ ERFS 2024**.

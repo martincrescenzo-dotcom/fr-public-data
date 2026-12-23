@@ -22,7 +22,7 @@ WHERE date >= DATE '2026-01-01' GROUP BY ALL ORDER BY 1, 3 DESC;
 
 ## Research
 
-[`research/`](research/README.md): two desk-research reports on the levers that move five
+[`research/`](research/README.md): desk research on the levers that move five
 French national objectives, with their notes and an index of every source cited.
 
 ## Sources and licence

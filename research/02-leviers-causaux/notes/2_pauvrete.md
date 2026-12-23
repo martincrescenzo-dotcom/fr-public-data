@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026 (non lues, ou revues de second rang lues en résumé). Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/03-pauvrete/` et `research/data/`.
+
 # Causally evidenced, actionable levers to reduce the French poverty rate (transfers, take-up, housing, family/childcare, taxation, SMIC)
 
 Research date: 14 Dec 2026. This file builds on `Leviers et goals OGSM France/2_pauvrete.md` and `6_complements_demande_smic_hly.md`. Items already sourced as "lu" there are only referenced here, not redone. They are marked "(déjà lu, note précédente)".

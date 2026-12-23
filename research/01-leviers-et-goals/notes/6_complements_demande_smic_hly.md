@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026 (non lues, ou revues de second rang lues en résumé). Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/03-pauvrete/` et `research/data/`.
+
 # Additions: demand-side levers, minimum wage and employment, Eurostat healthy life years
 
 Verification status:

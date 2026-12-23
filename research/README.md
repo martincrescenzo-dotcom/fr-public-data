@@ -10,7 +10,8 @@ French and kept verbatim:
 5. bonheurs des gents par la realisation personnelle / vocation (pas forcement manuelle)
 
 Framework: OGSM (Objectives, Goals, Strategies, Measures), classic definition. Goals are
-the observable results that show an objective advancing, stated without target values.
+the observable results that show an objective advancing. Only the poverty Goals carry
+target values so far.
 Study 2 adds two levels below each Goal: *moteurs* (intermediate outcomes, not
 actionable, e.g. employment of 55–64-year-olds) and *leviers actionnables* (instruments a
 public actor sets directly, e.g. the minimum legal retirement age), kept only with causal
@@ -21,7 +22,9 @@ drafted here.
 
 1. `data/goals.jsonl` and `data/leviers.jsonl`: the Goals and the levers, structured.
 2. `data/indicateurs.jsonl`: every indicator value used, with year, producer, source.
-3. `02-leviers-causaux/report.md`: the reasoning, in French. Study 2 supersedes study 1.
+3. `03-pauvrete/report.md` for poverty: numbered Goals and the strictest sources. It
+   supersedes studies 1 and 2 for objective 2.
+   `02-leviers-causaux/report.md` for the other objectives; it supersedes study 1.
 4. `flags.jsonl` before quoting anything: weak, borderline, corrected or conflicting sources.
 
 ## Layout
@@ -33,6 +36,9 @@ drafted here.
 | `data/indicateurs.jsonl` | Indicator values: objective, indicator, producer, area, population, value, unit, year, source, remark |
 | `01-leviers-et-goals/` | Study 1: report, notes, verification logs |
 | `02-leviers-causaux/` | Study 2: report, notes, verification logs |
+| `03-pauvrete/` | Poverty: Goals set at the top 5% of countries, feasibility, what is known of the levers; `top5_monde.py` recomputes the world targets |
+| `04-sens-de-la-vie/` | Life meaning: proposed building blocks. An inference, labelled as such, not a finding |
+| `data/retraits.jsonl` | Sources withdrawn from the poverty and employment evidence on 23 December 2026, with the reason |
 | `*/verification/*.jsonl` | One line per source checked: URL, version actually read, publisher, blue chip or not, access, action (confirmed, corrected, replaced, deleted, restored) |
 | `flags.jsonl` | Every source an agent should treat with care, with the reason |
 | `flags_manual.jsonl` | The judgment calls behind part of `flags.jsonl` |
@@ -41,8 +47,9 @@ drafted here.
 
 ## How the sources were checked
 
-Every link in every note was opened and the supporting passage read (802 source checks,
-December 2026). Claims were confirmed, corrected to match the source, re-sourced to a
+802 source checks were run in December 2026. **They were not all full reads:** 100 sources
+could not be opened at first (their claims were re-sourced, deleted, or restored after a
+later read), and many journal articles were read only as abstracts. Claims were confirmed, corrected to match the source, re-sourced to a
 blue-chip source, or deleted. Sources blocked to automated readers were then read in an
 ordinary browser where the site served them without any challenge; sites showing a
 CAPTCHA or bot check were left unread and their claims deleted. No block was bypassed.
@@ -60,6 +67,11 @@ abstract only, browser): check `flags.jsonl` before relying on the exact figure.
 
 **Evidence level** (study 2): 1 meta-analysis or systematic review, 2 randomised trial,
 3 quasi-experiment, 4 simulation or model, 5 observational association.
+
+**Stricter rule since 23 December 2026, applied so far to poverty and employment only:** no
+study known second-hand, and no second-tier journal read only as an abstract. First-tier
+(AER, QJE, JPE, REStud, Econometrica, Lancet, NEJM, JAMA, BMJ, Nature, Science, PNAS,
+Cochrane) abstracts stay, labelled. Objectives 1, 3, 4 and 5 still contain weaker sources.
 
 ## Flag types in flags.jsonl
 
