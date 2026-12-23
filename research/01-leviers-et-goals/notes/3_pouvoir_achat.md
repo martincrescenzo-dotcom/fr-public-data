@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Pouvoir d'achat : progression locale et en relatif international (France) — mesures, position, leviers
 
 Notes de recherche, rédigées le 14/12/2026. Convention : chaque chiffre porte sa source et son année. Statut : toutes les sources citées ont été ouvertes et lues le 14/12/2026 (statut « lu » ; « lu (version …) » quand une autre version a été lue). Les sources non institutionnelles (presse, blogs) ont été remplacées ou leurs affirmations supprimées. Les pages OCDE, qui renvoyaient 403 aux outils automatiques, ont ensuite été lues dans un navigateur (statut « lu (navigateur) ») et les affirmations qu'elles confirment ont été rétablies. Journal de vérification : `research_notes/_verification/01-leviers-et-goals__3_pouvoir_achat.jsonl`.

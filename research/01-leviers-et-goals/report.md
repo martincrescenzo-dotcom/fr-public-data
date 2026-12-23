@@ -1,6 +1,6 @@
 # Mesurer juste, puis choisir les leviers
 
-> Pour la pauvreté, l'étude 3 (`03-pauvrete`) remplace cette étude depuis le 23 décembre 2026 : Goals chiffrés et sources triées. Pour les autres objectifs, certaines sources ne sont lues qu'en résumé.
+> **Archive, ne pas citer.** Cette première étude contient encore des sources lues seulement en résumé. Elle est remplacée par `GOALS.md`, `03-pauvrete` et `02-leviers-causaux`.
 
 Version vérifiée : chaque source a été ouverte et lue ; seules les sources blue chip sont conservées. Les Goals corrigés et les leviers causaux sont dans l'étude 2.
 

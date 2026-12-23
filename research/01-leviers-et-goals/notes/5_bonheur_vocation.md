@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # 5. Bonheur des gens par la réalisation personnelle / vocation (pas forcément manuelle) — France
 
 Convention : `lu` = passage lu dans la source au cours de la vérification (déc. 2026). Quand la page citée était bloquée, la version effectivement lue est indiquée (ex. « lu (PDF du rapport) »). Les affirmations qui ne reposaient que sur la presse, une source commerciale ou une source non lue ont été supprimées.

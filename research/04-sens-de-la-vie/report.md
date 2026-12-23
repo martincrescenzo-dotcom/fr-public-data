@@ -41,5 +41,5 @@ Un essai aléatoire sur un programme de sens auprès de militaires ([Ríos et He
 ## Ce qui manque
 
 - Aucune preuve causale lue sur le sens de la vie dans la population générale.
-- Aucun chiffre mondial comparable et lu : pas de cible « top 5 % » honnête pour cet objectif.
+- Aucun chiffre mondial sur le sens de la vie. Le repère européen de 2013 (8,3 au Danemark et en Islande) ne permet pas de suivi annuel.
 - Il suffirait que l'INSEE repose la question de 2013 chaque année, avec une question par brique.

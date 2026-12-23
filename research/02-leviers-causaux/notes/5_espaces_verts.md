@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Leviers causaux actionnables : proximité des citoyens aux espaces verts (France)
 
 Notes compilées le 14 décembre 2026. Elles complètent `research_notes/Leviers et goals OGSM France/4_espaces_verts.md` et la section « Objectif 4 » du rapport, sans refaire ce qui y est déjà sourcé.

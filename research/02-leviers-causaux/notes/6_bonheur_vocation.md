@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # 6. Bonheur par la réalisation personnelle / vocation : leviers actionnables à preuve causale (France d'abord)
 
 Conventions :

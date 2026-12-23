@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Pouvoir d'achat (France, en local et en relatif) : leviers actionnables dont l'effet causal est établi
 
 Notes rédigées le 14/12/2026. Elles complètent [3_pouvoir_achat.md](../Leviers%20et%20goals%20OGSM%20France/3_pouvoir_achat.md) et [6_complements_demande_smic_hly.md](../Leviers%20et%20goals%20OGSM%20France/6_complements_demande_smic_hly.md) sans refaire ce qui y est déjà sourcé. Les instruments d'emploi (SMIC, allègements, retraites, emploi des seniors) sont hors périmètre ici.

@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Leviers causaux actionnables : espérance de vie en bonne santé (EVSI), France
 
 Scope: for each moteur of healthy life expectancy, the instruments a public actor sets directly (tax, price rule, regulation, budget line, programme design), with the causal study, the effect size in its own units, and the evidence grade. This complements `research_notes/Leviers et goals OGSM France/1_esperance_vie_bonne_sante.md`; items already sourced there are not redone.

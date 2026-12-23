@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Proximité des citoyens aux espaces verts (France) : indicateurs, objectifs, bénéfices, leviers
 
 Research notes, compiled 2026-12-14. Language: mixed EN/FR. Every figure has a source URL. Source verification (2026-12-14): every link was opened and read; all remaining claims are `lu`. Where the original page could not be opened, the version actually read is named in brackets (e.g. "lu : résumé Europe PMC"). Claims resting only on press, lobby or unreadable sources were deleted; the verification log is in `research_notes/_verification/01-leviers-et-goals__4_espaces_verts.jsonl`.

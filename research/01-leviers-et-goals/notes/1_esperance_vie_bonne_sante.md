@@ -1,3 +1,5 @@
+> **Archive de travail.** Cette note cite encore des sources retirées le 23 décembre 2026. Liste : `research/data/retraits.jsonl`. Ne pas citer cette note : utiliser `research/GOALS.md`, les rapports des études 2 et 3 et `research/data/`.
+
 # Espérance de vie en bonne santé (EVSI / HLY) en France : mesure, position, cibles, leviers
 
 Scope: objective "la progression de l'espérance de vie en bonne santé". France first, EU comparison. Notes in English with French terms. Every figure carries its year and source. Source verification (14 Dec 2026): every linked source below was opened and read (status `lu`); where the original link was blocked, the version actually read is named. Claims that rested only on non-blue-chip or unreadable sources were deleted. Log: `research_notes/_verification/01-leviers-et-goals__1_esperance_vie_bonne_sante.jsonl`.
