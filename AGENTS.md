@@ -95,7 +95,8 @@ GROUP BY ALL ORDER BY date DESC, numero DESC, groupe, n DESC;
 `research/` holds desk research on what moves five French objectives (healthy life
 expectancy, poverty, purchasing power, green space proximity, fulfilment at work):
 reports, their notes, and `sources.jsonl` (every citation with its reading status and
-evidence level). Start with `research/GOALS.md`, then `research/README.md`; respect its reading-status rules.
+evidence level). Start with `research/GOALS.md`, then `research/CLASSEMENT.md` (levers ranked) and
+`research/README.md`; respect its reading-status rules.
 
 ## Other official sources (not loaded here)
 

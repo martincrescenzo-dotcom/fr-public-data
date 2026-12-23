@@ -21,6 +21,7 @@ drafted here.
 ## Start here (agents)
 
 0. `GOALS.md`: one page, every Goal, its target or why it has none.
+   Then `CLASSEMENT.md`: every lever ranked by what it does to the Goal itself.
 1. `data/goals.jsonl` and `data/leviers.jsonl`: the Goals and the levers, structured.
 2. `data/indicateurs.jsonl`: every indicator value used, with year, producer, source.
 3. `03-pauvrete/report.md` for poverty: numbered Goals and the strictest sources. It
@@ -40,6 +41,7 @@ drafted here.
 | `GOALS.md` | All 19 Goals on one page; `top5_autres_objectifs.py` recomputes the non-poverty targets |
 | `03-pauvrete/` | Poverty: Goals set at the top 5% of countries, feasibility, what is known of the levers; `top5_monde.py` recomputes the world targets |
 | `04-sens-de-la-vie/` | Life meaning: proposed building blocks. An inference, labelled as such, not a finding |
+| `CLASSEMENT.md`, `classement.py` | Levers ranked per objective; the script checks that every lever in `leviers.jsonl` is covered, then writes the page from `data/classement.jsonl` |
 | `data/retraits.jsonl` | Sources withdrawn on 23 December 2026, with the reason |
 | `*/verification/*.jsonl` | One line per source checked: URL, version actually read, publisher, blue chip or not, access, action (confirmed, corrected, replaced, deleted, restored) |
 | `flags.jsonl` | Every source an agent should treat with care, with the reason |
@@ -71,8 +73,11 @@ abstract only, browser): check `flags.jsonl` before relying on the exact figure.
 3 quasi-experiment, 4 simulation or model, 5 observational association.
 
 **Stricter rule since 23 December 2026, applied to all five objectives:** no study known
-only second-hand, and no second-tier journal read only as an abstract. A few abstracts from
-first-tier journals stay, labelled. Working notes and study 1 are kept as history, marked
+only second-hand, and no second-tier journal read only as an abstract. Three abstracts from
+first-tier journals stay, labelled (Bloom 2013, Crépon 2013, Baker 2008). A second pass the
+same day read the originals of studies cited through another document; four findings were
+corrected (see `flags.jsonl`). The critics named in `conteste_par` were not re-checked in
+that pass: some are reported by another source. Working notes and study 1 are kept as history, marked
 "archive": do not cite them.
 
 ## Flag types in flags.jsonl

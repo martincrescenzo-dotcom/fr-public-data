@@ -34,6 +34,8 @@ Ces cibles sont celles du deuxième meilleur pays. Ce ne sont pas des cibles mon
 - **Espaces verts :** arbres autour des logements ; qualité des espaces verts dans les quartiers modestes.
 - **Bonheur :** écart de satisfaction entre modestes et aisés.
 
+Pour savoir quels leviers font bouger ces Goals : [`CLASSEMENT.md`](CLASSEMENT.md).
+
 ## Trois réserves
 
 1. « Top 5 % » veut dire « parmi les pays mesurés », et leur nombre change d'une ligne à l'autre.
