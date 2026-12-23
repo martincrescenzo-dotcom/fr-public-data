@@ -6,12 +6,13 @@ Version du 23 décembre 2026. Un OGSM par objectif, à partir de [`GOALS.md`](GO
 |---|---|---|
 | **O** | Objective : ce qu'on veut | Les mots de l'auteur, inchangés |
 | **G** | Goals : le résultat visé | Top 5 % des pays quand une comparaison honnête existe |
-| **S** | Strategies : le chemin choisi | **Des options, pas un choix.** Retenir l'une, c'est accepter ce qu'elle coûte. La case « Mon choix » est vide exprès |
+| **S** | Strategies : le chemin | Les leviers les mieux prouvés, dans l'ordre |
 | **M** | Measures : comment on sait si ça marche | Un indicateur, son point de départ, sa fréquence |
 
 Trois choses valent pour les cinq :
 - **Aucune échéance n'est fixée.** Sans date, un Goal ne peut pas échouer : c'est à l'auteur de la mettre.
-- **Aucune option n'est prouvée suffisante** pour atteindre un Goal.
+- **Aucune stratégie n'est prouvée suffisante** pour atteindre un Goal.
+- **Comment les stratégies sont choisies :** un effet montré par une étude solide, dans le bon sens, non contredit par une étude aussi solide. Un modèle n'est accepté que si rien de mesuré ne touche le Goal, et c'est écrit. L'ordre pèse la preuve, la proximité au Goal et la taille de l'effet : c'est un jugement.
 - « Qui décide » vient des études. L'État peut agir par une loi ou par un décret : ce point reste à vérifier levier par levier avant de chercher les votes.
 
 ## 1. Santé
@@ -26,15 +27,16 @@ Trois choses valent pour les cinq :
 | Garde-fou : réduire l'écart entre riches et pauvres | 13,0 ans d'espérance de vie chez les hommes, 8,7 chez les femmes (2020-2024) | Aucune ; ne pas l'aggraver |
 | Garde-fou : moins d'années avec une limitation forte | Point de départ non relevé | Aucune |
 
-**S : options**
+**S : les leviers les mieux prouvés**
 
-| Option | Leviers | Ce qu'on y gagne | Ce qu'on accepte | Qui décide |
-|---|---|---|---|---|
-| A. Faire reculer l'alcool et le tabac | **Contrôles routiers d'alcoolémie**, **Taxe sur l'alcool (prix +10 %)**, **Prix minimum de l'alcool**, **Prix du tabac** | Le seul groupe avec un effet simulé pour la France ; baisse des décès mesurée en Écosse | Des prix plus hauts, qui pèsent plus sur les ménages modestes ; opposition de la filière vin | État |
-| B. Soigner la santé mentale | **VigilanS**, **Psychothérapie structurée** | Effets mesurés sur la maladie ; sert aussi le bonheur | Effet sur les années en bonne santé non chiffré ; pas prouvé à grande échelle | État, Assurance maladie |
-| C. Changer le cadre de vie et de travail | **Aménagements pour la marche et le vélo**, **Mieux organiser le travail**, **Zones à faibles émissions** | Agit avant la maladie | Preuves surtout étrangères, parfois partagées ; contraintes sur la circulation | Villes, employeurs |
+| | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
+|---|---|---|---|---|---|
+| 1 | **Augmenter le prix du tabac** par la taxe | Prix +10 % : consommation −4 % | La plus solide : synthèse internationale du CIRC | Le gain en années de bonne santé n'est pas chiffré ; pèse plus sur les fumeurs modestes | État |
+| 2 | **Fixer un prix minimum de l'alcool** | Écosse : décès dus à l'alcool −13,4 %. Modèle pour la France : 29 600 années de vie en bonne santé par an | Mesure à l'étranger, confirmée par un modèle français de l'OCDE | Peu d'effet chez les personnes dépendantes | État |
+| 3 | **Rappeler chaque personne après une tentative de suicide**, partout (VigilanS) | Récidives −38 % à 12 mois ; 1 € investi en économise 2 | Deux mesures françaises | Concerne peu de personnes à l'échelle du pays | État |
+| 4 | **Donner accès à une psychothérapie structurée** | Dépression nettement réduite (0,47 à 0,79 écart-type) | La plus solide : 409 essais | Prouvé en essai, pas encore à l'échelle d'un pays | État, Assurance maladie |
 
-**Mon choix :** …
+**Écartés :** contrôles routiers d'alcoolémie (le plus gros effet simulé, 44 300 années par an, mais aucune mesure réelle dans nos sources : premier candidat à ajouter) ; taxe sur les sodas de 2012 et sport à l'école (effet presque nul) ; zones à faibles émissions (résultats partagés).
 
 **M**
 
@@ -58,15 +60,15 @@ Trois choses valent pour les cinq :
 | Garde-fou : moins de privations graves | 7,0 % (2025) | 2,0 % (Europe) |
 | Garde-fou : moins de pauvreté ou d'exclusion sociale | 20,8 % (2025) | 15,0 % (Europe) |
 
-**S : options**
+**S : les leviers les mieux prouvés**
 
-| Option | Leviers | Ce qu'on y gagne | Ce qu'on accepte | Qui décide |
-|---|---|---|---|---|
-| A. Augmenter les aides | **Relever les aides au logement**, **Relever le RSA**, **Relever les allocations familiales** | Le seul groupe avec un effet chiffré sur le taux français : −0,1 à −0,3 point pour +5 % | 760 à 850 M€ par an pour chaque +5 % ; hausse des loyers pour l'aide au logement ; effet sur le travail non simulé | État |
-| B. Donner à chacun ce à quoi il a droit | **Remplir la demande d'aide pendant un rendez-vous**, **Simplifier les courriers et afficher le montant**, **Solidarité à la source** | Aucun droit nouveau à créer ; jusqu'à −0,7 point si tout le monde demandait | Personne ne sait atteindre ce plafond ; un rendez-vous rapporte environ 6 € par mois | Caf, administration |
-| C. Miser sur l'emploi | **Accompagnement renforcé des chômeurs**, **Territoires zéro chômeur**, **Garde d'enfants à bas prix**, **RSA avec 15 à 20 heures d'activité** | Des effets mesurés sur l'emploi | Effet sur la pauvreté jamais mesuré ; emplois parfois pris à d'autres | État, départements, villes |
+| | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
+|---|---|---|---|---|---|
+| 1 | **Relever les aides ciblées** : aides au logement pour le taux, RSA pour les plus pauvres | Pour +5 % : −0,3 point (logement, 770 M€) et −0,1 point (RSA, 850 M€). Le RSA rapproche le plus les pauvres du seuil | **Simulé** par l'INSEE : aucun levier n'a d'effet mesuré sur ce taux | L'aide au logement fait monter les loyers (mesuré en France) | État |
+| 2 | **Accompagner intensivement les chômeurs**, d'abord ceux de longue durée | Retour à l'emploi +4 à +9 points à six mois ; effet plus fort pour le chômage long | Essai français sur plus de 200 000 personnes, et synthèse de 207 études | Effet sur la pauvreté non mesuré ; l'accompagnement agit surtout à court terme ; une partie des emplois est prise à d'autres | État |
+| 3 | **Remplir la demande d'aide avec la personne**, pendant un rendez-vous | +8,2 points de chances de toucher une nouvelle aide | Essai français sur 60 000 personnes | Environ 6 € par mois seulement | Caf |
 
-**Mon choix :** …
+**Écartés :** messages d'incitation et lettres réécrites (aucun effet solide) ; baisse de l'impôt sur le revenu (mauvais sens) ; hausse du SMIC (études contradictoires) ; Territoires zéro chômeur (gros effet, mais coût disputé : 11 300 à 28 526 € par emploi).
 
 **M**
 
@@ -93,15 +95,15 @@ Trois choses valent pour les cinq :
 | Garde-fou : le ménage du milieu y gagne aussi | Point de départ non relevé | Aucune |
 | Garde-fou : ce qui reste après les dépenses contraintes | −1,1 % (2025, provisoire, ensemble des ménages) | Aucune |
 
-**S : options**
+**S : les leviers les mieux prouvés**
 
-| Option | Leviers | Ce qu'on y gagne | Ce qu'on accepte | Qui décide |
-|---|---|---|---|---|
-| A. Faire baisser les prix et les loyers | **Autoriser à construire plus haut et plus dense**, **Autoriser plus de grandes surfaces**, **Encadrement des loyers** | Des effets mesurés ; peu de dépense publique directe, sauf pour l'encadrement (un tiers payé par l'État) | Voisins, petits commerces ou propriétaires y perdent ; la preuve sur la construction vient d'une seule ville | État, villes |
-| B. Mieux partager ou moins prélever | **Participation obligatoire dès 50 salariés**, **Baisse de l'impôt sur le revenu (tranches +5 %)**, **Coup de pouce au SMIC** | Va directement dans le revenu | La baisse d'impôt coûte 5,2 Md€ et augmente la pauvreté relative ; le partage réduit les profits ; l'effet du SMIC sur l'emploi est disputé | État |
-| C. Produire plus | **Âge légal à 64 ans**, **Adoption du numérique et de l'IA**, **Éducation et formation**, **Alléger la réglementation des services** | Les plus gros effets simulés à long terme sur le PIB | Délais de dix ans et plus ; ne dit pas qui en profite ; travailler plus longtemps pour l'âge légal | État |
+| | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
+|---|---|---|---|---|---|
+| 1 | **Étendre la participation obligatoire aux bénéfices** à plus d'entreprises | Part des salaires +1,8 point dans les entreprises concernées ; les moins qualifiés y gagnent ; pas d'effet significatif sur l'investissement | Mesure française | Prouvé pour le passage de 100 à 50 salariés en 1990, pas en dessous de 50 | État |
+| 2 | **Encadrer les loyers** dans les villes chères | Loyers −2 à −4 % en moyenne, environ −5 % à Paris | Deux évaluations françaises | Un tiers payé par l'État ; effet à long terme sur l'offre inconnu | État, villes |
+| 3 | **Autoriser à construire plus haut et plus dense** | Loyers des trois pièces 22 à 35 % plus bas que prévu après six ans | Mesure à Auckland | Une seule ville ; aucune étude française | Villes, État |
 
-**Mon choix :** …
+**Écartés :** Scellier (mauvais sens : terrains +8 à +10 %) ; crédit d'impôt recherche (aucun effet détecté dans les grandes entreprises) ; grandes surfaces (prix en baisse, mais données de 1994-1998) ; âge légal, IA, éducation (effets sur le PIB seulement simulés). **Aucune stratégie prouvée ne donne les +21 %.**
 
 **M**
 
@@ -126,15 +128,15 @@ Trois choses valent pour les cinq :
 
 **Attention :** la cible mondiale compte aussi les places publiques. On peut l'atteindre sans planter un arbre. La mesure INSEE ci-dessous est plus fidèle à l'objectif, mais n'existe pas dans les autres pays.
 
-**S : options**
+**S : les leviers les mieux prouvés**
 
-| Option | Leviers | Ce qu'on y gagne | Ce qu'on accepte | Qui décide |
-|---|---|---|---|---|
-| A. Ouvrir ce qui existe déjà | **Ouvrir les cours d'école au public**, **Ouvrir jardins de bailleurs, d'hôpitaux, cimetières ; créer des parcs** | Rapproche sans chercher de terrain | Gardiens et entretien à payer ; jamais mesuré en France ; une cour ouverte n'est pas forcément verte | Villes |
-| B. Créer du neuf | **Petits parcs de quartier en zone modeste**, **Fonds vert, renaturation des villes** | De vrais espaces verts en plus | Terrain rare et cher en ville dense ; résultats publiés en hectares, pas en habitants rapprochés | Villes, État |
-| C. Faire vivre les lieux actuels | **Parcs avec animations**, **Remise en état de terrains à l'abandon** | Les meilleures preuves : fréquentation et sécurité ressentie | Ne réduit la distance que si un lieu fermé s'ouvre ; preuves américaines | Villes |
+| | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
+|---|---|---|---|---|---|
+| 1 | **Ouvrir les cours d'école au public**, avec surveillance | +84 % d'enfants dehors et actifs | Une étude pilote, La Nouvelle-Orléans | C'est la seule des trois qui ajoute à coup sûr un lieu proche ; une cour n'est pas forcément verte | Villes |
+| 2 | **Transformer les terrains à l'abandon en espaces verts entretenus** | Habitants passant du temps dehors +76 % ; peur de sortir −58 % ; environ 5 $ par m² | Essai sur 541 terrains, Philadelphie | Rapproche seulement si le terrain est ouvert ; transposition incertaine | Villes |
+| 3 | **Animer les parcs**, pas seulement les aménager | Fréquentation +18 % | La plus solide des trois : deux revues d'études | Augmente l'usage, pas la proximité | Villes |
 
-**Mon choix :** …
+**Écartés :** règles de pleine terre, plan bioclimatique, cours Oasis, Fonds vert (jamais évalués sur la proximité). **Aucun levier au monde n'a été trouvé avec un effet mesuré sur la distance** : c'est l'objectif où la preuve est la plus faible.
 
 **M**
 
@@ -157,16 +159,15 @@ Trois choses valent pour les cinq :
 | Garde-fou : la note que chacun donne à sa vie | 6,6 sur 10 (2023-2025) | 7,2 (monde) |
 | Garde-fou : réduire l'écart entre modestes et aisés | 6,5 contre 7,9 sur 10 (2025) | Aucune |
 
-**S : options**
+**S : les leviers les mieux prouvés**
 
-| Option | Leviers | Ce qu'on y gagne | Ce qu'on accepte | Qui décide |
-|---|---|---|---|---|
-| A. Améliorer le travail | **Télétravail deux jours par semaine**, **Mieux organiser le travail** | Touche directement la satisfaction au travail | Une partie des métiers exclue du télétravail ; l'employeur décide, un vote agit peu | Employeurs |
-| B. Aider chacun à trouver sa voie | **Formation longue des adultes**, **Réunions d'orientation avec les parents en troisième**, **Projet de transition professionnelle** | Le plus proche du mot « vocation » | Les preuves les plus faibles : bilan de compétences, compte formation et apprentissage n'ont jamais été évalués sur le bien-être | État, partenaires sociaux |
-| C. Renforcer les liens et l'utilité aux autres | **Soutenir les associations de bénévoles**, **Ateliers de lecture et d'alphabétisation pour adultes** | Peut toucher ceux qui ne travaillent pas | Une seule grande mesure, à l'étranger | État, villes |
-| D. Soigner d'abord ceux qui vont mal | **Psychothérapie structurée**, **VigilanS** | Les effets les mieux prouvés ; sert aussi la santé | Réduit la souffrance ; rien ne montre que cela donne une vocation | État, Assurance maladie |
+| | Stratégie | Ce qui est prouvé | Preuve | Limite | Qui décide |
+|---|---|---|---|---|---|
+| 1 | **Mieux organiser le travail** (charge, horaires, participation), plutôt que former les individus à résister | Moins d'épuisement : preuve forte ; bien-être : preuve modérée | La plus solide : synthèse de 52 revues | Taille de l'effet non chiffrée dans nos sources | Employeurs |
+| 2 | **Permettre deux jours de télétravail** quand le métier le permet | Satisfaction au travail 8,19 contre 7,84 sur 10 ; démissions −33 % | Essai sur 1 612 salariés | Une entreprise chinoise, dont un auteur est président ; exclut beaucoup de métiers | Employeurs |
+| 3 | **Financer des formations longues pour les adultes**, pas courtes | Jeunes et zones pauvres : une formation professionnelle longue augmente la satisfaction de vie, une courte la baisse. Chômeurs : +8 % avec une formation de loisir intensive, −4 % avec une formation courte | Suivi de 45 924 personnes, Royaume-Uni | Ne vaut que pour ces groupes | État, partenaires sociaux |
 
-**Mon choix :** …
+**Écartés :** pleine conscience à l'école et applications de bien-être au travail (aucun effet) ; 35 heures (études contradictoires) ; compte formation, bilan de compétences, apprentissage (jamais évalués sur le bien-être). La psychothérapie, retenue pour la santé, sert aussi cet objectif. **Rien n'est prouvé sur le sens de la vie.**
 
 **M**
 
@@ -177,21 +178,17 @@ Trois choses valent pour les cinq :
 | Satisfaction au travail (Eurostat) | 7,1 sur 10 (2023) | Irrégulière |
 | Sens de sa vie (Eurostat) | 7,1 sur 10 (2013) | **Une seule fois** : le Goal principal n'est pas suivi |
 
-## Là où les objectifs se heurtent
+## Là où les stratégies se heurtent
 
-| Choix | Aide | Gêne |
+| Stratégie | Aide | Gêne |
 |---|---|---|
-| Baisse de l'impôt sur le revenu | Pouvoir d'achat | Pauvreté relative : le seuil monte |
-| Aides au logement | Taux de pauvreté | Pouvoir d'achat des autres locataires : les loyers montent |
-| Taxes ou prix minimum sur l'alcool et le tabac | Santé | Budget des ménages modestes qui continuent d'acheter |
-| Âge de la retraite plus élevé | PIB, emploi | Santé et pauvreté : plus de chômage, d'invalidité et de maladie avant la retraite |
+| Relever les aides au logement | Pauvreté | Pouvoir d'achat des autres locataires : les loyers montent |
+| Prix du tabac et de l'alcool | Santé | Budget des ménages modestes qui continuent d'acheter |
 
-Une option sert deux objectifs à la fois : **la santé mentale**, pour la santé et le bonheur.
+La psychothérapie et VigilanS servent deux objectifs à la fois : la santé et le bonheur.
 
-## Ce qui manque pour finir
+## Ce qui reste à l'auteur
 
-1. **Le choix** d'une option par objectif, ou d'un mélange.
-2. **Une date** par Goal principal.
-3. **Un ordre** entre les cinq objectifs, pour trancher quand ils se heurtent.
-
-Ces trois décisions reviennent à l'auteur.
+1. **Une date** par Goal principal.
+2. **Un ordre** entre les cinq objectifs, pour trancher quand ils se heurtent.
+3. **Un veto** sur toute stratégie qu'il refuse pour une raison de valeurs : la preuve dit ce qui marche, pas ce qui est juste.

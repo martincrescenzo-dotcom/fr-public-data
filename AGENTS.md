@@ -96,7 +96,7 @@ GROUP BY ALL ORDER BY date DESC, numero DESC, groupe, n DESC;
 expectancy, poverty, purchasing power, green space proximity, fulfilment at work):
 reports, their notes, and `sources.jsonl` (every citation with its reading status and
 evidence level). Start with `research/GOALS.md`, then `research/CLASSEMENT.md` (levers ranked),
-`research/OGSM.md` (one OGSM per objective; Strategies are options, not choices) and
+`research/OGSM.md` (one OGSM per objective; Strategies are the best-proven levers) and
 `research/README.md`; respect its reading-status rules.
 
 ## Other official sources (not loaded here)
